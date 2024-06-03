@@ -34,7 +34,7 @@ The andesite casing is based on wood's real life density and brass casing is bra
 
 In attempt to make the numbers nice though, the density coefficients have been adjusted to this:
 
-| Material | Density Coefficient (SU*min * s^-2) | Max Energy (SU*min) |
+| Material | Density Coefficient (SU*min^-1) | Max Energy (SU*min) |
 | ------------- | ------------- | ------------- |
 | Andesite Casing | 0.1  |  6,553.6  |
 | Brass Casing | 1  |  65,536  |
