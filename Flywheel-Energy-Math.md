@@ -27,6 +27,7 @@ $\text{Density Coefficient} = \frac{3439 * \pi^3}{1054687500} * \rho$
 | Material  | Density (kg/m^3) | Density Coefficient (SU*min * s^-2) | Max Energy (SU*min) |
 | ------------- | ------------- | ------------- | ------------- |
 | Andesite Casing  | 850 | 0.085  |  5,898.24  |
+| Copper Casing  | 4500 | 0.45  |  58,982.4  |
 | Brass Casing  | 8700 | 0.88  |  58,982.4  |
 | Train Casing  | 17400 | 1.76  |  117,964.8  |
 
