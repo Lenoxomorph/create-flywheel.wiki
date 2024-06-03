@@ -20,10 +20,14 @@ The fraction times the density is what the 'density coefficient' is in the confi
 
 $\text{Density Coefficient} = \frac{3439 * \pi^3}{4500000} * \rho$
 
-| Material  | Density (kg/m^3) | Density Coefficient (kg*m^2) | Max Energy (J) | Max Energy (SU*min) |
+But, this density coefficient equation is for standard SI units, so converting to SU*min, gives
+
+$\text{Density Coefficient} = \frac{3439 * \pi^3}{1054687500} * \rho$
+
+| Material  | Density (kg/m^3) | Density Coefficient (kg*m^2) | Max Energy (SU*min) |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Andesite Casing  | 850 | 20  |  1,310,720  |  5,592.4  |
-| Brass Casing  | 8500 | 200  |  13,107,200  |  55,924  |
-| Train Casing  | 17000 | 400  |  26,214,400  |  111,848  |
+| Andesite Casing  | 850 | 0.09  |  5,898.24  |
+| Brass Casing  | 8700 | 0.9  |  58,982.4  |
+| Train Casing  | 17400 | 1.8  |  117,964.8  |
 
 The andesite casing is based on wood's real life density and brass casing is brass's density.
