@@ -36,6 +36,7 @@ In attempt to make the numbers nice though, the density coefficients have been a
 
 | Material | Density Coefficient (SU*min^-1) | Max Energy (SU*min) |
 | ------------- | ------------- | ------------- |
-| Andesite Casing | 0.1  |  6,553.6  |
+| Andesite Casing | 0.125  |  8,192  |
+| Copper Casing  |  0.5  |  32,768  |
 | Brass Casing | 1  |  65,536  |
 | Train Casing | 2  |  131,072  |
