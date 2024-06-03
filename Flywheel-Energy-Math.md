@@ -12,11 +12,13 @@ where:
 
 Plugging in the flywheel dimensions gives: (and converting angular velocity to rpm)
 
+
+
 ## $E_{rotational} = \frac{3439 * \pi^3}{4500000} * \rho * {rpm}^2$
 
 The fraction times the density is what the 'density coefficient' is in the config
 
-## $\text{Density Coefficient} = \frac{3439 * \pi^3}{4500000} * \rho$
+$\text{Density Coefficient} = \frac{3439 * \pi^3}{4500000} * \rho$
 
 | Material  | Density (kg/m^3) | Density Coefficient (kg*m^2) | Max Energy (kg * m^2 * s^-2) (256rpm) |
 | ------------- | ------------- | ------------- | ------------- |
