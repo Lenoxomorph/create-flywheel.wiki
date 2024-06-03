@@ -25,7 +25,7 @@ But, this density coefficient equation is for standard SI units, so converting t
 $\text{Density Coefficient} = \frac{3439 * \pi^3}{1054687500} * \rho$
 
 | Material  | Density (kg/m^3) | Density Coefficient (kg*m^2) | Max Energy (SU*min) |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- | ------------- |
 | Andesite Casing  | 850 | 0.09  |  5,898.24  |
 | Brass Casing  | 8700 | 0.9  |  58,982.4  |
 | Train Casing  | 17400 | 1.8  |  117,964.8  |
