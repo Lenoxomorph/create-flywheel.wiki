@@ -31,3 +31,11 @@ $\text{Density Coefficient} = \frac{3439 * \pi^3}{1054687500} * \rho$
 | Train Casing  | 17400 | 1.8  |  117,964.8  |
 
 The andesite casing is based on wood's real life density and brass casing is brass's density.
+
+In attempt to make the numbers nice though, the density coefficients have been adjusted to this:
+
+| Material | Density Coefficient (SU*min * s^-2) | Max Energy (SU*min) |
+| ------------- | ------------- | ------------- |
+| Andesite Casing | 0.1  |  6,553.6  |
+| Brass Casing | 1  |  65,536  |
+| Train Casing | 2  |  131,072  |
